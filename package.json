@@ -1,0 +1,25 @@
+{
+  "name": "cues",
+  "version": "0.0.1",
+  "description": "computational currency",
+  "main": "scr/index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/healthscience/cues.git"
+  },
+  "keywords": [
+    "cues",
+    "currency",
+    "computational",
+    "society"
+  ],
+  "author": "aboynejames",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/healthscience/cues/issues"
+  },
+  "homepage": "https://github.com/healthscience/cues#readme"
+}
